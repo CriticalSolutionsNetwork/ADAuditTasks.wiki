@@ -5,7 +5,7 @@ online version: https://github.com/CriticalSolutionsNetwork/ADAuditTasks/wiki/Jo
 schema: 2.0.0
 ---
 
-# Join-CSVFiles
+# Join-CSVFile
 
 ## SYNOPSIS
 Joins multiple CSV files with the same headers into a single CSV file.
@@ -13,7 +13,7 @@ Joins multiple CSV files with the same headers into a single CSV file.
 ## SYNTAX
 
 ```
-Join-CSVFiles [-CSVFilePaths] <String[]> [[-AttachmentFolderPath] <String>] [<CommonParameters>]
+Join-CSVFile [-CSVFilePaths] <String[]> [[-AttachmentFolderPath] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,21 +36,6 @@ This example will merge the contents of "C:\path\to\csv1.csv" and
 
 ## PARAMETERS
 
-### -CSVFilePaths
-An array of strings containing the file paths of the CSV files to be merged.
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 1
-Default value: None
-Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
 ### -AttachmentFolderPath
 The output folder path where the merged CSV file will be saved.
 Default location is "C:\temp\MergedCSV".
@@ -63,6 +48,21 @@ Aliases:
 Required: False
 Position: 2
 Default value: C:\temp\MergedCSV
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -CSVFilePaths
+An array of strings containing the file paths of the CSV files to be merged.
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
