@@ -85,7 +85,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: "$($script:MyInvocation.MyCommand.Name -replace '\..*') report ran for $($env:USERDNSDOMAIN) on host $($env:COMPUTERNAME)."
+Default value: "$($script:MyInvocation.MyCommand.Name -replace '\..*') report ran for $($env:USERDOMAIN) on host $($env:COMPUTERNAME)."
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -233,7 +233,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: "$($script:MyInvocation.MyCommand.Name -replace '\..*') report ran for $($env:USERDNSDOMAIN) on host $($env:COMPUTERNAME)."
+Default value: "$($script:MyInvocation.MyCommand.Name -replace '\..*') report ran for $($env:USERDOMAIN) on host $($env:COMPUTERNAME)."
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

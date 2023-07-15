@@ -1,6 +1,6 @@
 ﻿---
 Module Name: ADAuditTasks
-Module Guid: 6b72cdb3-2101-4a7e-b0d0-968a70018809
+Module Guid: 7ddb359a-e07f-4be0-b63a-a81f44c61fff
 Download Help Link: https://audittaskshelpfiles.blob.core.windows.net/helpfiles/
 Help Version: 1.0.0.5
 Locale: en-US
@@ -34,7 +34,7 @@ Takes a search string to find commonly named accounts.
 Creates a host name or tag based on predetermined criteria for as many as 999 hosts at a time.
 
 ### [Get-NetworkAudit](Get-NetworkAudit)
-Discovers local network and runs port scans on all hosts found for specific or default sets of ports and displays MAC ID vendor info.
+Discovers the local network and runs port scans on all hosts found for specific or default sets of ports, displaying MAC ID vendor info.
 
 ### [Get-QuickPing](Get-QuickPing)
 Performs a quick ping on a range of IP addresses and returns an array of IP addresses
