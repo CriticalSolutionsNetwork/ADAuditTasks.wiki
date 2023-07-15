@@ -18,10 +18,7 @@ Welcome to the ADAuditTasks Wiki! This Wiki provides documentation and guidance 
 * [Join-CSVFiles](Join-CSVFiles)
 * [Merge-ADAuditZip](Merge-ADAuditZip)
 * [Merge-NmapToADHostAudit](Merge-NmapToADHostAudit)
-* [New-GraphEmailApp](New-GraphEmailApp)
-* [New-PatchTuesdayReport](New-PatchTuesdayReport)
 * [Send-AuditEmail](Send-AuditEmail)
-* [Send-GraphAppEmail](Send-GraphAppEmail)
 * [Submit-FTPUpload](Submit-FTPUpload)
 
 For more information about each function, click on the corresponding link in the table of contents.
